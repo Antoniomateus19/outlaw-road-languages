@@ -1728,5 +1728,13 @@
  "{0} upgrade at the end",
  "Revolvers: carry two at once after the Silver Creek bank job",
  "Swap to {0} (double-click)",
- "Swap to {0} (tap {1})"
+ "Swap to {0} (tap {1})",
+ "Player",
+ "Welcome, outlaw",
+ "Welcome, outlaw. Choose your language, your name and your country.",
+ "Your name",
+ "Country",
+ "Your name and country appear on the endless chase scoreboard.",
+ "Pick a name of {0} to {1} letters.",
+ "Choose your country."
 ]
