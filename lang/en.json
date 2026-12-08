@@ -1738,5 +1738,15 @@
  "Pick a name of {0} to {1} letters.",
  "Choose your country.",
  "Checking the name…",
- "That name is taken. Pick another one."
+ "That name is taken. Pick another one.",
+ "Scoreboard",
+ "best distance",
+ "World",
+ "Loading…",
+ "No scores yet. Be the first!",
+ "Could not reach the scoreboard. Check the connection and try again.",
+ "Your best of {0} yd goes up when you are back online.",
+ "End of the chase",
+ "{0} went down. Your best chase: {1} yd.",
+ "Endless chase · best distance"
 ]
