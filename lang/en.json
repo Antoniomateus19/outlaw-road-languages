@@ -1751,5 +1751,17 @@
  "Endless chase · best distance",
  "Sound",
  "On",
- "Off"
+ "Off",
+ "{0} points",
+ "{0} riders down",
+ "best score",
+ "Your best of {0} points goes up when you are back online.",
+ "{0} went down. {1} points this chase. Your best: {2}.",
+ "Points: {0} per yard",
+ "{0} per rider down",
+ "{0} per boss",
+ "{0} per $ or ◆",
+ "{0} per nugget",
+ "{0} per item",
+ "Endless chase · best score"
 ]
