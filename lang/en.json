@@ -1748,5 +1748,8 @@
  "Your best of {0} yd goes up when you are back online.",
  "End of the chase",
  "{0} went down. Your best chase: {1} yd.",
- "Endless chase · best distance"
+ "Endless chase · best distance",
+ "Sound",
+ "On",
+ "Off"
 ]
