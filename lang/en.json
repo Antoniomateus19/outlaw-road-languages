@@ -1736,5 +1736,7 @@
  "Country",
  "Your name and country appear on the endless chase scoreboard.",
  "Pick a name of {0} to {1} letters.",
- "Choose your country."
+ "Choose your country.",
+ "Checking the name…",
+ "That name is taken. Pick another one."
 ]
